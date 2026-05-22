@@ -1,0 +1,235 @@
+﻿[
+	{
+		"AssetType": "Laptop",
+		"Brand": "Dell",
+		"ModelName": "Latitude 5420",
+		"PurchaseDate": "2022-09-10",
+		"PurchasePriceUSD": 1200,
+		"OfficeLocation": "Sweden",
+		"SerialNumber": "SE-LAP-001",
+		"EmployeeUsername": "anna.s",
+		"WarrantyExpirationDate": "2023-09-10"
+	},
+	{
+		"AssetType": "Laptop",
+		"Brand": "HP",
+		"ModelName": "EliteBook 840",
+		"PurchaseDate": "2023-06-15",
+		"PurchasePriceUSD": 1350,
+		"OfficeLocation": "Sweden",
+		"SerialNumber": "SE-LAP-002",
+		"EmployeeUsername": "mikael.h",
+		"WarrantyExpirationDate": "2024-06-15"
+	},
+	{
+		"AssetType": "Desktop",
+		"Brand": "Lenovo",
+		"ModelName": "ThinkCentre M80",
+		"PurchaseDate": "2021-11-30",
+		"PurchasePriceUSD": 900,
+		"OfficeLocation": "Sweden",
+		"SerialNumber": "SE-DESK-001",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2022-11-30"
+	},
+	{
+		"AssetType": "Mobile",
+		"Brand": "Apple",
+		"ModelName": "iPhone 12",
+		"PurchaseDate": "2023-08-10",
+		"PurchasePriceUSD": 999,
+		"OfficeLocation": "Sweden",
+		"SerialNumber": "SE-MOB-001",
+		"EmployeeUsername": "sofia.l",
+		"WarrantyExpirationDate": "2024-08-10"
+	},
+	{
+		"AssetType": "Tablet",
+		"Brand": "Samsung",
+		"ModelName": "Galaxy Tab S7",
+		"PurchaseDate": "2022-12-01",
+		"PurchasePriceUSD": 650,
+		"OfficeLocation": "Sweden",
+		"SerialNumber": "SE-TAB-001",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2023-12-01"
+	},
+	{
+		"AssetType": "OfficeEquipment",
+		"Brand": "Logitech",
+		"ModelName": "C920 Webcam",
+		"PurchaseDate": "2024-10-05",
+		"PurchasePriceUSD": 120,
+		"OfficeLocation": "Sweden",
+		"SerialNumber": "SE-OFF-001",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2025-10-05"
+	},
+
+	{
+		"AssetType": "Laptop",
+		"Brand": "Apple",
+		"ModelName": "MacBook Pro 14",
+		"PurchaseDate": "2022-03-01",
+		"PurchasePriceUSD": 2200,
+		"OfficeLocation": "Spain",
+		"SerialNumber": "ES-LAP-001",
+		"EmployeeUsername": "carlos.m",
+		"WarrantyExpirationDate": "2023-03-01"
+	},
+	{
+		"AssetType": "Laptop",
+		"Brand": "Acer",
+		"ModelName": "Swift 5",
+		"PurchaseDate": "2023-09-20",
+		"PurchasePriceUSD": 1100,
+		"OfficeLocation": "Spain",
+		"SerialNumber": "ES-LAP-002",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2024-09-20"
+	},
+	{
+		"AssetType": "Desktop",
+		"Brand": "HP",
+		"ModelName": "ProDesk 600",
+		"PurchaseDate": "2021-07-15",
+		"PurchasePriceUSD": 850,
+		"OfficeLocation": "Spain",
+		"SerialNumber": "ES-DESK-001",
+		"EmployeeUsername": "laura.p",
+		"WarrantyExpirationDate": "2022-07-15"
+	},
+	{
+		"AssetType": "Mobile",
+		"Brand": "Samsung",
+		"ModelName": "Galaxy S21",
+		"PurchaseDate": "2023-11-10",
+		"PurchasePriceUSD": 899,
+		"OfficeLocation": "Spain",
+		"SerialNumber": "ES-MOB-001",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2024-11-10"
+	},
+	{
+		"AssetType": "Tablet",
+		"Brand": "Apple",
+		"ModelName": "iPad Air",
+		"PurchaseDate": "2024-03-12",
+		"PurchasePriceUSD": 750,
+		"OfficeLocation": "Spain",
+		"SerialNumber": "ES-TAB-001",
+		"EmployeeUsername": "maria.r",
+		"WarrantyExpirationDate": "2025-03-12"
+	},
+	{
+		"AssetType": "OfficeEquipment",
+		"Brand": "BenQ",
+		"ModelName": "Projector MW560",
+		"PurchaseDate": "2022-01-10",
+		"PurchasePriceUSD": 500,
+		"OfficeLocation": "Spain",
+		"SerialNumber": "ES-OFF-001",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2023-01-10"
+	},
+
+	{
+		"AssetType": "Laptop",
+		"Brand": "Dell",
+		"ModelName": "XPS 13",
+		"PurchaseDate": "2023-05-25",
+		"PurchasePriceUSD": 1600,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-LAP-001",
+		"EmployeeUsername": "john.d",
+		"WarrantyExpirationDate": "2024-05-25"
+	},
+	{
+		"AssetType": "Laptop",
+		"Brand": "Lenovo",
+		"ModelName": "ThinkPad X1 Carbon",
+		"PurchaseDate": "2024-08-01",
+		"PurchasePriceUSD": 1900,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-LAP-002",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2025-08-01"
+	},
+	{
+		"AssetType": "Desktop",
+		"Brand": "Apple",
+		"ModelName": "Mac Mini M2",
+		"PurchaseDate": "2025-02-10",
+		"PurchasePriceUSD": 999,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-DESK-001",
+		"EmployeeUsername": "sarah.k",
+		"WarrantyExpirationDate": "2026-02-10"
+	},
+	{
+		"AssetType": "Desktop",
+		"Brand": "Dell",
+		"ModelName": "OptiPlex 7090",
+		"PurchaseDate": "2022-05-22",
+		"PurchasePriceUSD": 950,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-DESK-002",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2023-05-22"
+	},
+	{
+		"AssetType": "Mobile",
+		"Brand": "Google",
+		"ModelName": "Pixel 7",
+		"PurchaseDate": "2024-11-01",
+		"PurchasePriceUSD": 799,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-MOB-001",
+		"EmployeeUsername": "kevin.b",
+		"WarrantyExpirationDate": "2025-11-01"
+	},
+	{
+		"AssetType": "Mobile",
+		"Brand": "Apple",
+		"ModelName": "iPhone 13",
+		"PurchaseDate": "2021-12-15",
+		"PurchasePriceUSD": 899,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-MOB-002",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2022-12-15"
+	},
+	{
+		"AssetType": "Tablet",
+		"Brand": "Microsoft",
+		"ModelName": "Surface Pro 8",
+		"PurchaseDate": "2023-10-30",
+		"PurchasePriceUSD": 1200,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-TAB-001",
+		"EmployeeUsername": "linda.w",
+		"WarrantyExpirationDate": "2024-10-30"
+	},
+	{
+		"AssetType": "OfficeEquipment",
+		"Brand": "Cisco",
+		"ModelName": "Switch SG350",
+		"PurchaseDate": "2021-06-10",
+		"PurchasePriceUSD": 450,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-OFF-001",
+		"EmployeeUsername": null,
+		"WarrantyExpirationDate": "2022-06-10"
+	},
+	{
+		"AssetType": "OfficeEquipment",
+		"Brand": "Epson",
+		"ModelName": "WorkForce Pro WF-4830",
+		"PurchaseDate": "2024-12-01",
+		"PurchasePriceUSD": 350,
+		"OfficeLocation": "USA",
+		"SerialNumber": "US-OFF-002",
+		"EmployeeUsername": "mark.t",
+		"WarrantyExpirationDate": "2025-12-01"
+	}
+]
